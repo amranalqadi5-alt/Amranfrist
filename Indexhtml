@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة مختصرة</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: system-ui, 'Segoe UI', 'Tahoma', sans-serif;
+            background: #f9fafb;
+            color: #1f2937;
+            line-height: 1.5;
+        }
+        .container { max-width: 1100px; margin: auto; padding: 0 20px; }
+        /* navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .logo { font-weight: bold; font-size: 1.4rem; color: #2563eb; }
+        .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+        .nav-links a { text-decoration: none; color: #4b5563; }
+        .nav-links a:hover { color: #2563eb; }
+        /* hero */
+        .hero {
+            text-align: center;
+            padding: 3rem 0 2rem;
+        }
+        .hero h1 { font-size: 2.2rem; margin-bottom: 1rem; }
+        .hero p { color: #4b5563; max-width: 600px; margin: 0 auto 1.5rem; }
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .btn:hover { background: #1d4ed8; }
+        /* cards */
+        .cards {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            border: 1px solid #eef2ff;
+            width: 260px;
+            text-align: center;
+        }
+        .card i { font-size: 2rem; color: #2563eb; margin-bottom: 0.75rem; display: inline-block; }
+        .card h3 { margin-bottom: 0.5rem; }
+        .card p { font-size: 0.9rem; color: #6b7280; }
+        footer {
+            background: #1f2937;
+            color: #9ca3af;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 700px) {
+            nav { flex-direction: column; gap: 0.5rem; }
+            .hero h1 { font-size: 1.8rem; }
+        }
+    </style>
+    <!-- أيقونات بسيطة من Font Awesome (اختياري لتزيين خفيف) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><i class="fas fa-code"></i> بسيط</div>
+        <ul class="nav-links">
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#">مميزات</a></li>
+            <li><a href="#">اتصل</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <h1>مرحبًا بك في <span style="color:#2563eb">الصفحة المختصرة</span></h1>
+            <p>تصميم بسيط، أنيق وسريع. مناسب للعرض الأولي أو المشاريع الصغيرة.</p>
+            <a href="#" class="btn" id="clickBtn">ابدأ الآن</a>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <i class="fas fa-rocket"></i>
+                <h3>سرعة عالية</h3>
+                <p>كود خفيف جدًا بدون تعقيدات.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>متجاوب</h3>
+                <p>يعمل بشكل مثالي على جميع الأجهزة.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-heart"></i>
+                <h3>أنيق</h3>
+                <p>تصميم بسيط يجذب الانتباه.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 — صفحة HTML مختصرة. جميع الحقوق محفوطة</p>
+    </footer>
+
+    <script>
+        document.getElementById('clickBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('شكرًا لتفاعلك! هذه صفحة نموذجية مختصرة.');
+        });
+    </script>
+</body>
+</html>
